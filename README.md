@@ -18,12 +18,6 @@ I build mobile apps and practical developer tools, with a focus on native iOS, c
 | :--- | :--- | :--- |
 | [**Pet Monitor**](https://github.com/Terriermon/pet_monitor) | A peer-to-peer pet video calling app supporting LAN and Tailscale. | Flutter · WebRTC |
 | [**Notebook Translator**](https://github.com/Terriermon/ipynb_translate_to_chinese) | Translate Jupyter Notebook content into Chinese while preserving its structure. | Python · LangChain |
-| [**TEComboboxView**](https://github.com/Terriermon/TEComboboxView) | A native Swift iOS UI component, available via CocoaPods. | Swift · iOS |
-
-## Learning in public · 学习记录
-
-- [**LeetcodeBySwift**](https://github.com/Terriermon/LeetcodeBySwift) — algorithm exercises in Swift.
-- [**SwiftLearn**](https://github.com/Terriermon/SwiftLearn) · [**DartLearn**](https://github.com/Terriermon/DartLearn) · [**TypeScriptLearn**](https://github.com/Terriermon/TypeScriptLearn) — language learning notes and repositories.
 
 ---
 
