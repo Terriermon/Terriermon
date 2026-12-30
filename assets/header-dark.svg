@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 320" width="1120" height="320" role="img" aria-labelledby="title desc">
+<title id="title">Terriermon — Mobile engineering and developer tools</title><desc id="desc">A restrained developer portfolio banner in sapphire and slate, with a geometric phone and signal illustration.</desc>
+<defs><linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101722"/><stop offset="1" stop-color="#172337"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="1118" height="318" rx="15"/></clipPath></defs>
+<rect x="1" y="1" width="1118" height="318" rx="15" fill="url(#surface)" stroke="#334155" stroke-width="2"/>
+<g clip-path="url(#frame)" fill="none" stroke="#334966" stroke-width="1.2" opacity=".75"><circle cx="966" cy="144" r="220"/><circle cx="966" cy="144" r="171"/><circle cx="966" cy="144" r="122"/><path d="M698 256h422M698 64h422M812 0v320M1048 0v320"/></g>
+<g fill="#a5b9ff"><rect x="52" y="48" width="10" height="10" rx="3"/><circle cx="966" cy="16" r="4"/><circle cx="1090" cy="144" r="4"/><circle cx="843" cy="144" r="4"/></g>
+<text x="75" y="57" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="3.2" fill="#b7c5d9">DEVELOPER / BUILD LOG</text>
+<text x="49" y="143" font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="69" font-weight="750" letter-spacing="-2.5" fill="#f0f5ff">Terriermon</text>
+<text x="53" y="183" font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="23" font-weight="500" letter-spacing="-.4" fill="#b7c5d9">Mobile engineering &amp; developer tools.</text>
+<path d="M53 221h595" stroke="#334155" stroke-width="1.4"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#a5b9ff" font-weight="500" letter-spacing="1.3"><text x="53" y="259">SWIFT</text><text x="139" y="259">/</text><text x="165" y="259">FLUTTER</text><text x="274" y="259">/</text><text x="300" y="259">WEBRTC</text><text x="399" y="259">/</text><text x="425" y="259">PYTHON</text></g>
+<g transform="translate(842,52)" stroke="#a5b9ff" stroke-width="2.5" fill="#101722" stroke-linecap="round" stroke-linejoin="round"><rect width="108" height="214" rx="20"/><path d="M39 15h30" stroke="#b7c5d9" stroke-width="3"/><rect x="12" y="34" width="84" height="141" rx="9" fill="#172337" stroke="#334966"/><path d="M27 103h13l9-16 11 29 11-18h13" stroke-width="3"/><path d="M42 194h24" stroke="#b7c5d9" stroke-width="3"/></g>
+<g transform="translate(980,108)" stroke="#a5b9ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect width="76" height="56" rx="9" fill="#172337"/><path d="m16 22 11 7-11 7m22 0h20"/><path d="M-30 28H0" stroke-dasharray="3 5"/></g>
+<text x="972" y="289" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.4" fill="#b7c5d9">BUILD • LEARN</text>
+</svg>
